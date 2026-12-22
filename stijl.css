@@ -136,6 +136,26 @@ a { color: inherit; }
 }
 .film video { opacity: 0; transition: opacity 0.5s linear; }
 .film video.speelt { opacity: 1; }
+.pauze {
+  position: absolute;
+  right: max(var(--rand), calc(50% - var(--breed) / 2));
+  bottom: 1.1rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0 0 0 0.35rem;
+  border: 0;
+  background: rgb(10 10 14 / 0.55);
+  color: #f4f7fa;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0.6rem 100%);
+  cursor: pointer;
+  transition: background-color 0.2s var(--rustig);
+}
+.pauze[hidden] { display: none; }
+.pauze:hover { background: var(--granaat); }
+.pauze:focus-visible { clip-path: none; outline: 3px solid #f4f7fa; outline-offset: -3px; }
 .opening h1, .groot-adres, .over h2 {
   font-weight: 700;
   line-height: 0.98;

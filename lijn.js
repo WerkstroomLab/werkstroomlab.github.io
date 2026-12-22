@@ -239,19 +239,56 @@
   };
   const films = () => {
     if (minderBeweging.matches || navigator.connection?.saveData) return;
+    const alle = [...document.querySelectorAll(".film video")];
+    const dichtbij = new Set();
+    let stil = false;
+    const knoppen = alle.map((v) => {
+      const k = document.createElement("button");
+      k.type = "button";
+      k.className = "pauze";
+      k.hidden = true;
+      k.innerHTML = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="currentColor"/></svg>';
+      k.addEventListener("click", () => {
+        stil = !stil;
+        toon();
+        for (const w of alle) stil ? w.pause() : dichtbij.has(w) && speel(w);
+      });
+      v.parentElement.append(k);
+      return k;
+    });
+    const toon = () => knoppen.forEach((k) => {
+      if (stil) k.hidden = false;
+      const { pauze, speel: hervat } = k.parentElement.dataset;
+      k.setAttribute("aria-label", stil ? hervat : pauze);
+      k.querySelector("path").setAttribute("d", stil ? "M5 2.5v15L17.5 10z" : "M4 3h4.2v14H4zM11.8 3H16v14h-4.2z");
+    });
+    toon();
     const speel = (v) => {
+      if (stil) return;
       const bron = staand.matches ? v.dataset.smal : v.dataset.breed;
       if (v.getAttribute("src") !== bron) {
         v.classList.remove("speelt");
         v.src = bron;
       }
-      v.play().then(() => v.classList.add("speelt"), () => {});
+      const k = v.parentElement.querySelector(".pauze");
+      v.play().then(() => {
+        v.classList.add("speelt");
+        k.hidden = false;
+      }, (fout) => {
+        if (fout.name !== "NotAllowedError") return;
+        stil = true;
+        k.hidden = false;
+        toon();
+      });
     };
     const kijker = new IntersectionObserver((rij) => {
-      for (const r of rij) r.isIntersecting ? speel(r.target) : r.target.pause();
+      for (const { target: v, isIntersecting } of rij) {
+        isIntersecting ? dichtbij.add(v) : dichtbij.delete(v);
+        isIntersecting ? speel(v) : v.pause();
+      }
     }, { rootMargin: "50% 0px" });
-    document.querySelectorAll(".film video").forEach((v) => kijker.observe(v));
-    staand.addEventListener("change", () => document.querySelectorAll(".film video[src]").forEach(speel));
+    alle.forEach((v) => kijker.observe(v));
+    staand.addEventListener("change", () => dichtbij.forEach(speel));
   };
   const letters = document.fonts?.ready ?? Promise.resolve();
   Promise.race([letters, new Promise((r) => setTimeout(r, 600))]).then(() => {
