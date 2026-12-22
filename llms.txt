@@ -1,19 +1,19 @@
 # Werkstroomlab
 
-> Wij maken vakmanschap efficiënter: websites en marketing, software op maat en AI-automatisering voor vakmensen en kmo’s. Werkstroomlab, Kortrijk.
+> Werkstroomlab in Kortrijk bouwt websites, software op maat en AI-automatisering voor vakmensen en kmo’s die hun tijd liever aan het echte werk besteden.
 
 Werkstroomlab is een merk van S.N. bv, Jan Carreerstraat 35, 8501 Kortrijk, België (BE 0632.668.840).
 
 ## Diensten
 
-- **Websites en marketing**: Een website die klanten brengt terwijl u op de werf staat. Wij ontwerpen en bouwen uw website, tonen uw werk in beeld en video en zorgen dat u gevonden wordt in Google. Daarna houden wij de site snel, veilig en up-to-date.
-- **Software op maat**: Alles netjes bijgehouden, op één plek. Wij bouwen het programma rond uw manier van werken: voorraad, machines, planning, transport en retours. Geen losse lijstjes meer, minder zoekwerk, en iedereen ziet dezelfde stand.
-- **AI-automatisering**: Werk dat elke dag terugkomt, loopt vanzelf. Mails sorteren, bestelbonnen overnemen, offertes voorbereiden: het systeem zet alles klaar, u keurt goed. Apart te gebruiken of ingebouwd in uw software.
+- **Websites en marketing**: Een website die werk binnenhaalt terwijl u op de werf staat. Wij ontwerpen en bouwen uw website, schrijven de teksten en tonen uw werk in beeld en video. Wij zorgen dat klanten u vinden in Google en houden de site daarna snel, veilig en up-to-date.
+- **Software op maat**: Alles netjes bijgehouden op één plaats, en tijd bespaard. Wij bouwen het programma rond uw manier van werken: voorraad, planning, werkbonnen, transport en retours. Geen losse lijstjes meer, minder zoekwerk, en iedereen ziet dezelfde stand.
+- **AI-automatisering**: Werk dat elke dag terugkomt, loopt vanzelf. Mails sorteren, bestelbonnen overnemen, offertes voorbereiden: het systeem zet alles klaar, u keurt goed. Zo bespaart u tijd en houdt u de controle. Apart te gebruiken of ingebouwd in uw software.
 
 ## Werk
 
-- [Czyste Horyzonty](https://czystehoryzonty.pl): Schoonmaak van appartementsgebouwen, Szczecin
-- [m2komplex](https://m2komplex.pl): Renovatie van badkamers, woningen en huizen, Szczecin
+- [Czyste Horyzonty](https://czystehoryzonty.pl): Schoonmaak van appartementsgebouwen in Szczecin, Polen. Site in het Pools.
+- [m2komplex](https://m2komplex.pl): Renovatie van badkamers en woningen in Szczecin, Polen. Site in het Pools.
 
 ## Pagina's
 

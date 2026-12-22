@@ -2,7 +2,7 @@
   "use strict";
   const H = 180, MIDDEN = 90, MODI = 9;
   const minderBeweging = matchMedia("(prefers-reduced-motion: reduce)");
-  const liggend = matchMedia("(min-width: 47.5rem) and (orientation: landscape)");
+  const liggend = matchMedia("(min-width: 40rem) and (orientation: landscape)");
   const staand = matchMedia("(orientation: portrait)");
   const toeval = (zaad) => () => {
     zaad = (zaad + 0x6d2b79f5) | 0;
