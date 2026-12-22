@@ -148,6 +148,7 @@ a { color: inherit; }
 }
 .frase {
   margin-bottom: 0.7rem;
+  text-wrap: balance;
   color: var(--inkt);
   font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.375rem);
   line-height: 1.3;
